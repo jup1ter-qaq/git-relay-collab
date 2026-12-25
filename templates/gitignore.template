@@ -1,0 +1,52 @@
+# Secrets & local credentials
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.pfx
+auth.json
+config.toml
+credentials*
+*secret*
+
+# Python / Node / virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+node_modules/
+
+# Build & LaTeX auxiliary files
+*.aux
+*.log
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.bbl
+*.blg
+*.spl
+
+# Large binaries & local packaging bundles (keep GitHub repo lean)
+*.pt
+*.pth
+*.ckpt
+*.h5
+*.hdf5
+*.mph
+*.zip
+submission/
+dist/
+scratch/
+tmp/
+.tmp/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*.swo
+*~
